@@ -48,6 +48,14 @@ public class OpenMobileNetworkToolkit extends CarrierService {
         SharedPreferencesGrouper spg = SharedPreferencesGrouper.getInstance(this);
         PersistableBundle configForSubId = new PersistableBundle();
         Log.d(TAG, "applying carrier config");
+
+        // API 34
+        if (sdk_version >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            configForSubId.putBoolean(CarrierConfigManager.KEY_VONR_ENABLED_BOOL, true);
+            configForSubId.putBoolean(CarrierConfigManager.KEY_VONR_ON_BY_DEFAULT_BOOL, true);
+            configForSubId.putBoolean(CarrierConfigManager.KEY_VONR_SETTING_VISIBILITY_BOOL, true);
+        }
+
         // API 27
         if (sdk_version >= Build.VERSION_CODES.O_MR1) {
             configForSubId.putBoolean(CarrierConfigManager.KEY_DISPLAY_HD_AUDIO_PROPERTY_BOOL, spg.getSharedPreference(SPType.MOBILE_NETWORK).getBoolean("switch_KEY_DISPLAY_HD_AUDIO_PROPERTY_BOOL",false));

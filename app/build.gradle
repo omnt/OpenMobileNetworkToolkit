@@ -7,7 +7,7 @@
 plugins {
     id 'com.android.application'
     id 'androidx.navigation.safeargs'
-    id("org.spdx.sbom") version "0.11.0"
+    id("org.spdx.sbom") version "0.13.0"
 }
 
 def keystoreProperties = new Properties()
@@ -131,7 +131,7 @@ spdxSbom {
 }
 
 dependencies {
-    def work_version = "2.11.2"
+    def work_version = "2.12.0"
     def room_version = '2.8.4'
 
     testImplementation 'junit:junit:4.13.2'
@@ -149,15 +149,15 @@ dependencies {
     implementation "org.jetbrains.kotlinx:kotlinx-coroutines-guava:1.11.0"
     implementation 'androidx.preference:preference:1.2.1'
     implementation "androidx.room:room-runtime:$room_version"
-    implementation 'androidx.appcompat:appcompat:1.7.1'
-    implementation 'com.google.guava:guava:33.6.0-jre'
+    implementation 'androidx.appcompat:appcompat:1.8.0'
+    implementation 'com.google.guava:guava:33.8.0-jre'
     implementation 'androidx.concurrent:concurrent-futures:1.3.0'
-    implementation 'androidx.activity:activity:1.13.0'
-    implementation 'androidx.fragment:fragment:1.8.9'
+    implementation 'androidx.activity:activity:1.13.1'
+    implementation 'androidx.fragment:fragment:1.9.2'
     implementation 'com.google.android.material:material:1.14.0'
-    implementation 'androidx.constraintlayout:constraintlayout:2.2.1'
-    implementation 'androidx.navigation:navigation-fragment:2.9.8'
-    implementation 'androidx.navigation:navigation-ui:2.9.8'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.2'
+    implementation 'androidx.navigation:navigation-fragment:2.10.2'
+    implementation 'androidx.navigation:navigation-ui:2.10.2'
     implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.2.0'
     implementation 'androidx.preference:preference-ktx:1.2.1'
     implementation 'androidx.recyclerview:recyclerview:1.4.0'
@@ -166,9 +166,9 @@ dependencies {
     implementation 'com.google.android.gms:play-services-location:21.4.0'
     implementation 'com.github.anastr:speedviewlib:1.6.1'
     implementation "androidx.viewpager2:viewpager2:1.1.0"
-    implementation "androidx.compose.material3:material3:1.4.0"
-    implementation 'com.hivemq:hivemq-mqtt-client:1.3.15'
-    implementation "androidx.compose.material3:material3:1.4.0"
+    implementation "androidx.compose.material3:material3:1.5.0"
+    implementation 'com.hivemq:hivemq-mqtt-client:1.4.2'
+    implementation "androidx.compose.material3:material3:1.5.0"
     implementation "com.squareup.moshi:moshi:1.15.2"
     implementation "com.squareup.moshi:moshi-adapters:1.15.2"
 }
